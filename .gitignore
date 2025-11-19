@@ -1,0 +1,39 @@
+# === ARCHIVOS DE VARIABLES DE ENTORNO ===
+.env
+.env.local
+.env.*.localp
+/entornoVirtual
+# === ENTORNOS VIRTUALES ===
+venv/
+.venv/
+env/
+ENV/
+
+# === CACHE DE PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === ARCHIVOS DE CONFIGURACIÓN NO NECESARIOS ===
+*.log
+
+# === SQL, BACKUPS, DUMPS ===
+*.sql
+*.sqlite
+*.db
+*.bak
+
+# === CONFIGURACIÓN DE EDITORES ===
+.vscode/
+.idea/
+
+# === CARPETAS TEMPORALES ===
+tmp/
+temp/
+
+# === ARCHIVOS DEL SISTEMA ===
+.DS_Store
+Thumbs.db
+
+# === ENTORNO COLAB / JUPYTER ===
+.ipynb_checkpoints/
